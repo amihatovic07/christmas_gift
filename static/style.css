@@ -1,0 +1,14 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.message{
+    text-align: center;
+    padding: 20px;
+    background-color: #e8e3e3ef;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    margin: 20px auto;
+    border-radius: 10px;
+}

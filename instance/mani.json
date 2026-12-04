@@ -1,0 +1,20 @@
+{
+    "pokloni": [
+        {
+            "ime": "Poklon 1",
+            "status": "zatvoren"
+        },
+        {
+            "ime": "Poklon 2",
+            "status": "zatvoren"
+        },
+        {
+            "ime": "Poklon 3",
+            "status": "zatvoren"
+        },
+        {
+            "ime": "Poklon 4",
+            "status": "otvoren"
+        }
+    ]
+}
