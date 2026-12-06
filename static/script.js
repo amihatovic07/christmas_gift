@@ -43,11 +43,7 @@ async function provjera() {
 
         const userData = await response.json();
 
-        // 4. Izdvoji statuse poklona
-        userStatus = userData.pokloni.map(poklon => poklon.status);
-
-        // 5. Vrati rezultat
-        return userStatus;
+        return userData;
 
     } catch (error) {
         console.error('Greška:', error);
@@ -59,10 +55,11 @@ const loginBtn = document.querySelector('#login-btn');
 const passwordInput = document.getElementById('password');
 
 async function handleLogin() {
-    const statuses = await provjera();
+    const userData = await provjera();
 
-    if (statuses !== null) {
-        console.log('Statusi poklona:', statuses);
+    if (userData !== null) {
+        console.log('Podaci korisnika:', userData);
+        updateGiftBoxes(userData);
     }
 
     passwordInput.value = '';
@@ -77,4 +74,51 @@ passwordInput.addEventListener('keydown', (event) => {
         event.preventDefault();
         handleLogin();
     }
+});
+
+function updateGiftBoxes(userData) {
+    const giftBoxes = document.querySelectorAll('.gift-box');
+
+    userData.pokloni.forEach((poklon, index) => {
+        const gift = giftBoxes[index];
+
+        if (!gift) return;
+
+        if (poklon.status === "otvoren") {
+            gift.classList.remove('zatvoren');
+            gift.classList.add('otvoren');
+            gift.classList.add('selectedGift');
+
+            gift.onclick = () => {
+                document.getElementById('gift-message').textContent =
+                    userData.poruka;
+
+                modal.showModal();
+            };
+
+        } else if (poklon.status === "zatvoren") {
+            gift.classList.remove('otvoren');
+            gift.classList.remove('selectedGift');
+            gift.classList.add('zatvoren');
+
+            gift.onclick = null;
+        }
+    });
+}
+
+const giftBoxes = document.querySelectorAll('.gift-box');
+
+giftBoxes.forEach(gift => {
+    gift.addEventListener('mouseenter', () => {
+        if (gift.classList.contains('otvoren')) {
+            gift.classList.add('your_gift');
+        }
+    });
+});
+
+const modal = document.getElementById('gift-modal');
+const closeModal = document.getElementById('close-modal');
+
+closeModal.addEventListener('click', () => {
+    modal.close();
 });

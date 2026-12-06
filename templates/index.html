@@ -10,14 +10,50 @@
     <div class="message"><h1>Sretan božić!</h1><p>Svakome je poklon spreman na njihovom vlastitom mjestu, kako bismo imali zanimljiv božić molim te da se pridržiš pravila i da nađeš svoj poklon bez ikakvih, hint će ti biti dan ćim ovdje otvoriš digitalnu verziju poklona, uživaj :)</p></div>
     <div class="message"><label for="password">Lozinka:</label><input type="password" id="password" placeholder="Unesite svoju lozinku: "><button type="button" id="login-btn">Prijavi se</button></div>
     <div class="gift">
-        <div class="christmass tree"></div>
-        <div class="gift-boxes">
-            <div class="gift-box"></div>
-            <div class="gift-box"></div>
-            <div class="gift-box"></div>
-            <div class="gift-box"></div>
+        <div class="christmas-tree">
+            <div id="christmas-tree-3d"></div>
         </div>
+        
+<div class="gift-boxes">
+    <div class="gift-box gift-1 zatvoren">
+        <span class="gift-bow"></span>
+        <span class="gift-label">Mama</span>
+    </div>
+
+    <div class="gift-box gift-2 zatvoren">
+        <span class="gift-bow"></span>
+        <span class="gift-label">Tata</span>
+    </div>
+
+    <div class="gift-box gift-3 zatvoren">
+        <span class="gift-bow"></span>
+        <span class="gift-label">Deny</span>
+    </div>
+
+    <div class="gift-box gift-4 zatvoren">
+        <span class="gift-bow"></span>
+        <span class="gift-label">Mani</span>
+    </div>
+
+        <dialog id="gift-modal">
+    <div class="modal-content">
+        <button id="close-modal" type="button">✕</button>
+
+        <h1>🎄 Sretan Božić! 🎄</h1>
+        <p id="gift-message"></p>
+    </div>
+</dialog>
     </div>
     <script src="../static/script.js"></script>
+    <script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="./../static/tree3d.js"></script>
+
 </body>
 </html>

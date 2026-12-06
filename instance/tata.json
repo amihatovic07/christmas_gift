@@ -1,20 +1,9 @@
 {
-    "pokloni": [
-        {
-            "ime": "Poklon 1",
-            "status": "zatvoren"
-        },
-        {
-            "ime": "Poklon 2",
-            "status": "otvoren"
-        },
-        {
-            "ime": "Poklon 3",
-            "status": "zatvoren"
-        },
-        {
-            "ime": "Poklon 4",
-            "status": "zatvoren"
-        }
-    ]
+  "pokloni": [
+    { "status": "zatvoren" },
+    { "status": "otvoren" },
+    { "status": "zatvoren" },
+    { "status": "zatvoren" }
+  ],
+  "poruka": "Dragi tata, tvoj poklon je na x2"
 }
