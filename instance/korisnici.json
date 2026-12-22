@@ -2,23 +2,28 @@
     "users": [
         {
             "username": "mama",
-            "password": "1404"
+            "password": "1404",
+            "broj": ""
         },
         {
             "username": "tata",
-            "password": "6831"
+            "password": "6831",
+            "broj": ""
         },
         {
             "username": "deny",
-            "password": "3142"
+            "password": "3142",
+            "broj": ""
         },
         {
             "username": "mani",
-            "password": "7890"
+            "password": "7890",
+            "broj": ""
         },
         {
             "username": "meja",
-            "password": "2631"
+            "password": "2631",
+            "broj": ""
         }
     ]
 }
