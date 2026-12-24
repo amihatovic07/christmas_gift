@@ -6,6 +6,6 @@
     { "status": "zatvoren" },
     { "status": "zatvoren" }
   ],
-  "poruka": "Dragi tata, ove godine ti si bio taj koji je pronalazio riješenja za neke probleme u obitelji, financijske brige, edukacijske dileme, ljubavne jadi te si kroz sve to smišljao sa svojom obitelji svoje vlastite solucije, makar u određenim situacijama bio si previše zaokupiran sa time da pronađeš soluciju za probleme da si malko grubo se odnosio prema nekima, tvoja težnja za detaljnošću je opravdana. Nadam se da ćeš uzeti u obzir ovo te da češ poraditi na tome, svakako tvoj poklon su ova poruka i pdf datoteka koja će ti pomoći u tvom radu sa STAYPILOT aplikacijom i samim programskim jezikom Java Script.",
-  "prezentacija":"./../static/poklon_tata.pdf"
+  "poruka": "Dragi tata, ove godine bio si onaj koji je neprestano pokušavao pronaći rješenja za različite probleme u našoj obitelji, od financijskih briga i obrazovnih dilema pa sve do naših ljubavnih jada. Kroz sve to pokazao si koliko ti je stalo do nas i naše budućnosti.\nZnam da te tvoja želja za pronalaženjem najboljeg rješenja i težnja prema detaljnosti ponekad toliko zaokupe ali volio bih da se u nadolazećoj godini svi zajedno potrudimo imati više strpljenja i razumijevanja jedni za druge.\nS obzirom na to koliko se trudiš oko razvoja svoje aplikacije StayPilot, odlučio sam iskoristiti svoje znanje i napraviti nešto što će ti pomoći u daljnjem radu. Pripremio sam ti priručnik koji će ti omogućiti bolje razumijevanje JavaScripta i same aplikacije.\nNadam se da će ti moj poklon biti koristan i da ćeš uz njegovu pomoć biti korak bliže ostvarenju svojeg cilja, baš kao što ti nama svakodnevno pomažeš ostvarivati naše.\nVolim te, tata. Sretan Božić! ❤️",
+  "prezentacija": "./../static/poklon_tata.pdf"
 }

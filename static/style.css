@@ -526,3 +526,7 @@ body {
 #gift-modal {
     z-index: 100;
 }
+
+#gift-message {
+    white-space: pre-wrap;
+}
